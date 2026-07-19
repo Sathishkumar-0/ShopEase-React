@@ -1,0 +1,77 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Theme variables - Light Mode */
+  --bg-gradient: linear-gradient(135deg, #fdf2e9 0%, #f3e8ff 50%, #e0f2fe 100%);
+  --text-color: #111827;
+  --text-muted: #6b7280;
+  
+  --card-bg: #ffffff;
+  --card-border: #e5e7eb;
+  --card-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --card-shadow-hover: 0 20px 40px rgba(15, 23, 42, 0.16);
+  --card-border-hover: #cbd5e1;
+  --card-img-bg: linear-gradient(135deg, #f8fafc, #eef2ff);
+  --card-title-hover: #1d4ed8;
+  --card-price-hover: #dc2626;
+
+  --control-bg: rgba(255, 255, 255, 0.85);
+  --control-border: #e5e7eb;
+  --control-input-bg: #ffffff;
+  --control-label: #374151;
+  --control-input-border: #d1d5db;
+
+  --no-results-bg: #ffffff;
+  --no-results-border: #e5e7eb;
+}
+
+[data-theme="dark"] {
+  /* Theme variables - Dark Mode */
+  --bg-gradient: linear-gradient(135deg, #090d16 0%, #111029 50%, #062436 100%);
+  --text-color: #f3f4f6;
+  --text-muted: #9ca3af;
+
+  --card-bg: #1e293b;
+  --card-border: rgba(255, 255, 255, 0.08);
+  --card-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --card-shadow-hover: 0 20px 40px rgba(0, 0, 0, 0.55);
+  --card-border-hover: rgba(255, 255, 255, 0.25);
+  --card-img-bg: linear-gradient(135deg, #1e293b, #0f172a);
+  --card-title-hover: #60a5fa;
+  --card-price-hover: #f87171;
+
+  --control-bg: rgba(30, 41, 59, 0.85);
+  --control-border: rgba(255, 255, 255, 0.08);
+  --control-input-bg: #0f172a;
+  --control-label: #9ca3af;
+  --control-input-border: rgba(255, 255, 255, 0.2);
+
+  --no-results-bg: #1e293b;
+  --no-results-border: rgba(255, 255, 255, 0.08);
+}
+
+html {
+  scroll-behavior: smooth;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg-gradient);
+  background-attachment: fixed;
+  color: var(--text-color);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+#root {
+  min-height: 100vh;
+}
+

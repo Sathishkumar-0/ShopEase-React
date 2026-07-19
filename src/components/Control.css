@@ -1,0 +1,68 @@
+.control-panel {
+  display: flex;
+  color: var(--text-color);
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 16px;
+  padding: 20px 24px;
+  margin: 0 auto 24px;
+  max-width: 1200px;
+  background: var(--control-bg);
+  border: 1px solid var(--control-border);
+  border-radius: 16px;
+  box-shadow: var(--card-shadow);
+  backdrop-filter: blur(8px);
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.control-panel__group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 220px;
+  flex: 1;
+}
+
+.control-panel__label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--control-label);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  transition: color 0.3s ease;
+}
+
+.control-panel__input,
+.control-panel__select {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid var(--control-input-border);
+  border-radius: 999px;
+  background: var(--control-input-bg);
+  color: var(--text-color);
+  font-size: 0.95rem;
+  outline: none;
+  transition:
+    border-color 0.2s ease,
+    background-color 0.3s ease,
+    color 0.3s ease,
+    box-shadow 0.2s ease;
+}
+
+.control-panel__input:focus,
+.control-panel__select:focus {
+  border-color: #f59e0b;
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.15);
+}
+
+@media (max-width: 768px) {
+  .control-panel {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .control-panel__group {
+    min-width: 100%;
+  }
+}

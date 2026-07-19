@@ -1,0 +1,37 @@
+.page-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 150px 36px 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+}
+
+.page-content h1 {
+  margin: 0;
+  font-size: 3rem;
+  color: var(--text-color);
+  line-height: 1.15;
+  transition: color 0.3s ease;
+}
+
+.page-content p {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.9;
+  color: var(--text-muted);
+  max-width: 800px;
+  transition: color 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .page-content {
+    padding: 100px 20px 32px;
+  }
+
+  .page-content h1 {
+    font-size: 1.7rem;
+  }
+}
